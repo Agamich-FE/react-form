@@ -1,0 +1,14 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: 'Roboto', serif;
+  font-weight: 400;
+}
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
